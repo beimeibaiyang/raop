@@ -17,7 +17,12 @@ whole package.
 | ICCAD 2017 compatibility-processing and exact reconstruction checks | `provenance/iccad2017_reconstruction_audit_public.csv`, `provenance/iccad2017_input_hashes_public.csv` |
 | Tool and host settings | `protocols/ispd2015/innovus_environment_manifest.md` |
 | Numerical recomputation | `scripts/recompute_reported_results.py` |
-| Paper wording, operator constants, and full Supplement tables | `paper/` |
+| Tables III and IV, E2b and E2c | `results/ispd2015/ablations/E2b_fixed_xy.csv`, `results/ispd2015/ablations/E2c_fixed_no_deflation.csv` |
+| Tables IV, S8 and S8(a), 100 observations and 20 summaries | `results/ispd2015/fixed_policy/` |
+| Fig. 4 and Table S9, subgroup ratios and point coordinates | `results/ispd2015/state_benefit/`, `results/ispd2015/decision_trace/` |
+| Table S10, routed threshold sensitivity | `results/ispd2015/threshold_sensitivity/` |
+| Tables X, S11 and S12, local and published results (Li et al., DAC 2025, Table I) | `results/ispd2015/published_comparison/` |
+| Table S13, single-run quality exceptions | `results/ispd2015/quality_provenance/` |
 
 ## Included because they are necessary
 
@@ -27,7 +32,7 @@ whole package.
 - Public transformation audits, input hashes, opportunity-count audits, code
   identifiers, and a code-only diff needed to connect the reported control to
   its implementation.
-- A single comprehensive recomputation script, manuscript snapshots, scope
+- A single comprehensive recomputation script, measurement notes, scope
   limitations, notices, and package checksums.
 
 ## Intentionally excluded

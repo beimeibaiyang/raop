@@ -1,3 +1,45 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Restricted benchmark and physical-design inputs
+*.def
+*.def.gz
+*.lef
+*.lef.gz
+*.lib
+*.sdc
+*.spef
+*.sdf
+*.gds
+*.gdsii
+*.odb
+
+# Proprietary routing artifacts
+*.log
+*.log.*
+*.rpt
+*.rpt.*
+*.enc
+*.enc.dat/
+innovus.*
+*.cmd
+*.cmd.*
+
+# Local execution and licensing configuration
+.env
+.env.*
+*.lic
+*.license
+*.key
+
+# Non-public working directories
+benchmarks/
+raw_inputs/
+raw_logs/
+routing_reports/
+private/
+scratch/
+
+# Exclude PDF files
+*.pdf

@@ -1,0 +1,3 @@
+Design,Policy_mapping,DRC,DRWL_um,Vias,Returned_seconds_not_RT,Runs,Time_note
+matrix_mult_a,No-Deflation and RAOP share,6839,3958079.865,836538,3386,1,Returned seconds are not used as RT
+matrix_mult_b,Fixed XY,51263,3784818.8,802198,822,1,Returned seconds are not used as RT

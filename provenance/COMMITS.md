@@ -1,5 +1,13 @@
 # Code provenance
 
+## Evidence revision for IEEE Access
+
+This revision synchronizes four corrected measurements across the main
+results and fixed-policy controls. It adds E2b, E2c, S8–S13, and Fig. 4 data
+and recomputes the affected aggregates. The experimental implementation
+identifier below remains unchanged. The evidence revision is identified
+by the repository revision and `provenance/SHA256SUMS`.
+
 ## ICCAD 2017 equal-route-opportunity control
 
 - Experiment commit: `c7c43fdaf309543a07bb72050b79bdd709e79324`

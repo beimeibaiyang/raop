@@ -24,6 +24,14 @@ eight scalar instances. Thus 14 of 20 instances reach the probe. The full raw
 descriptor and normalized-margin record is
 `results/ispd2015/decision_trace/decision_trace_and_margins.csv`.
 
+## Operator stopping tolerances
+
+The local XPlace-Route baseline (E1) retains its original Legacy relative
+area-change tolerance of 0.01. The Legacy branch within RAOP uses 0.005,
+including when a threshold perturbation selects Legacy. These tolerances
+govern termination after selection and are distinct from the mean
+congestion gate of 0.010.
+
 ## Evaluation boundary
 
 The settings are flow-specific heuristic thresholds. Their one-at-a-time

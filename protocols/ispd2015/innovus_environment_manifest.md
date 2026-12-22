@@ -4,7 +4,14 @@ This public manifest records the environment fields needed to interpret the
 reported physical-only routing results. It omits internal file locations,
 licence configuration, and launch history.
 
-## Tool and host
+## Placement environment
+
+Placement used NVIDIA GeForce RTX 4090 GPUs with 24 GB per GPU,
+Python 3.10.20, PyTorch 2.6.0, and CUDA 12.4.
+ISPD 2015 placement used random seed 0, deterministic execution,
+and 20 CPU threads. The host and CPU settings below describe routing.
+
+## Routing tool and host
 
 | Item | Recorded value |
 |---|---|

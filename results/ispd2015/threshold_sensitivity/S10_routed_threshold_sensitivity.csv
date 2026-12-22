@@ -1,0 +1,10 @@
+Design,Setting,Selected_policy,DRC,PT_s,RT_s,Timing_batch
+matrix_mult_1,default,Scalar,13365,43.5645,1722,Threshold sensitivity (separate from S8)
+matrix_mult_1,top1_0p18,Legacy,14533,32.6304,1370,Threshold sensitivity (separate from S8)
+matrix_mult_1,hv_2p70,XY,12967,43.1184,1984,Threshold sensitivity (separate from S8)
+matrix_mult_2,default,XY,13193,43.7379,3117,Threshold sensitivity (separate from S8)
+matrix_mult_2,hv_3p15,Scalar,13510,43.9897,3031,Threshold sensitivity (separate from S8)
+matrix_mult_2,hv_3p30,Scalar,13510,43.0788,3031,Threshold sensitivity (separate from S8)
+superblue16_a,default,Scalar,1478,206.0800,5826,Threshold sensitivity (separate from S8)
+superblue16_a,hv_2p70,XY,1580,355.4388,5737,Threshold sensitivity (separate from S8)
+superblue16_a,hv_2p85,XY,1580,346.3803,5737,Threshold sensitivity (separate from S8)
